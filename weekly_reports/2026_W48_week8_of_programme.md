@@ -1,5 +1,5 @@
 # Weekly Training Report — Week 8 of 8
-**Generated: 27 November 2026** | Period: 2026-11-20 → 2026-11-27
+**Generated: 28 November 2026** | Period: 2026-11-21 → 2026-11-28
 *Hevy data: automatic ✅ | Nutrition + sleep: fill in at check-in*
 
 ---
@@ -13,7 +13,7 @@
 | Leg Press ⭐ | 4×10 @ 170.0kg | 3×10 @ 240.0kg | 🚀 |
 | Seated Leg Curl ⭐ | 3×12 @ 110.0kg | 3×12 @ 57.0kg | ❌ |
 
-**Sessions completed:** 8/5 | **Total working sets:** 92 | ❌ Below target
+**Sessions completed:** 10/5 | **Total working sets:** 127 | ✅ On target
 
 ---
 
@@ -27,6 +27,8 @@
 - **2026-11-26** — Upper (Volume) (0 min, 7 exercises)
 - **2026-11-27** — Warm up (0 min, 4 exercises)
 - **2026-11-27** — Lower (Volume) (0 min, 6 exercises)
+- **2026-11-28** — Warm up (0 min, 5 exercises)
+- **2026-11-28** — Arms + Shoulders + Missed Accessories (0 min, 8 exercises)
 
 ---
 
@@ -108,6 +110,7 @@
 | 2026-11-26 | Upper (Volume) | 3×7 @ BW | 4×8 @ BW | ✅ Target hit | S1: BW×8 | S2: BW×8 | S3: BW×8 | S4: BW×8 |
 | 2026-11-26 | Warm up | 3×7 @ BW | 1×5 @ BW | ⚠️ Sets short: 1/3 | S1: BW×5 |
 | 2026-11-27 | Warm up | 3×7 @ BW | 1×5 @ BW | ⚠️ Sets short: 1/3 | S1: BW×5 |
+| 2026-11-28 | Warm up | 3×7 @ BW | 2×5 @ BW | ⚠️ Sets short: 2/3 | S1: BW×5 | S2: BW×5 |
 
 #### Chin Up
 | Session | Target | Actual | Status |
@@ -233,6 +236,7 @@
 | 2026-11-24 | Warm up | 2×40s @ BW | 2×0 @ BW | ✅ Target hit | S1: 20s | S2: 20s |
 | 2026-11-26 | Warm up | 2×40s @ BW | 1×0 @ BW | ⚠️ Sets short: 1/2 | S1: 20s |
 | 2026-11-27 | Warm up | 2×40s @ BW | 1×0 @ BW | ⚠️ Sets short: 1/2 | S1: 20s |
+| 2026-11-28 | Warm up | 2×40s @ BW | 2×0 @ BW | ✅ Target hit | S1: 20s | S2: 20s |
 
 #### Scapular Pull Ups
 > ⚠️ Primer — shoulder activation
@@ -243,23 +247,31 @@
 | 2026-11-24 | Warm up | 2×5 @ BW | 2×5 @ BW | ✅ Target hit | S1: BW×5 | S2: BW×5 |
 | 2026-11-26 | Warm up | 2×5 @ BW | 1×5 @ BW | ⚠️ Sets short: 1/2 | S1: BW×5 |
 | 2026-11-27 | Warm up | 2×5 @ BW | 1×5 @ BW | ⚠️ Sets short: 1/2 | S1: BW×5 |
+| 2026-11-28 | Warm up | 2×5 @ BW | 2×5 @ BW | ✅ Target hit | S1: BW×5 | S2: BW×5 |
 
 
 ### Extra Exercises (not in programme)
 
+- **Overhead Press (Barbell)**: 3 working sets, best 35.0kg × 12 reps
+- **Bicep Curl (Barbell)**: 3 working sets, best 35.0kg × 12 reps
+- **Wide Pull Up**: 3 working sets, best BW × 6 reps
+- **Overhead Triceps Extension (Cable)**: 3 working sets, best 35.0kg × 11 reps
+- **Seated Cable Row - V Grip (Cable)**: 2 working sets, best 75.0kg × 10 reps
+- **Back Extension (Weighted Hyperextension)**: 3 working sets, best 15.0kg × 10 reps
+- **Preacher Curl (Barbell)**: 5 working sets, best 25.0kg × 15 reps
+- **Crunch (Machine)**: 3 working sets, best 50.0kg × 12 reps
+- **Squat (Bodyweight)**: 2 working sets, best BW × 10 reps
+- **Push Up**: 2 working sets, best BW × 10 reps
 - **Bulgarian Split Squat (Dumbbell)**: 3 working sets, best 30.0kg × 11 reps
 - **Hip Thrust (Machine)**: 3 working sets, best 150.0kg × 10 reps
 - **Hip Adduction (Machine)**: 2 working sets, best 135.0kg × 18 reps
 - **Hip Abduction (Machine)**: 2 working sets, best 105.0kg × 15 reps
-- **Squat (Bodyweight)**: 2 working sets, best BW × 10 reps
 - **Chest Press (Machine)**: 3 working sets, best 62.5kg × 10 reps
 - **Rear Delt Reverse Fly (Machine Rollers)**: 3 working sets, best 50.0kg × 8 reps
 - **Chest Fly One Arm (Machine)**: 3 working sets, best 77.0kg × 12 reps
 - **Bicep Curl (Cable)**: 3 working sets, best 55.0kg × 10 reps
-- **Push Up**: 1 working sets, best BW × 10 reps
 - **Romanian Deadlift (Barbell)**: 3 working sets, best 50.0kg × 12 reps
 - **Incline Chest Press (Machine)**: 3 working sets, best 35.0kg × 10 reps
-- **Seated Cable Row - V Grip (Cable)**: 3 working sets, best 80.0kg × 10 reps
 
 ---
 
@@ -296,4 +308,4 @@
 
 ---
 
-*Auto-generated: 2026-11-27 18:22 UTC | Source: Hevy API*
+*Auto-generated: 2026-11-28 17:13 UTC | Source: Hevy API*
