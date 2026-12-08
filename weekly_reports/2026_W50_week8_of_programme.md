@@ -1,5 +1,5 @@
 # Weekly Training Report — Week 8 of 8
-**Generated: 07 December 2026** | Period: 2026-11-30 → 2026-12-07
+**Generated: 08 December 2026** | Period: 2026-12-01 → 2026-12-08
 *Hevy data: automatic ✅ | Nutrition + sleep: fill in at check-in*
 
 ---
@@ -13,7 +13,7 @@
 | Leg Press ⭐ | 4×10 @ 170.0kg | 3×10 @ 240.0kg | 🚀 |
 | Seated Leg Curl ⭐ | 3×12 @ 110.0kg | ❌ Not logged | ❌ |
 
-**Sessions completed:** 10/5 | **Total working sets:** 123 | ✅ On target
+**Sessions completed:** 12/5 | **Total working sets:** 139 | ⚠️ High — watch recovery
 
 ---
 
@@ -29,6 +29,8 @@
 - **2026-12-05** — Lower (Volume) (0 min, 6 exercises)
 - **2026-12-07** — Warm up (0 min, 5 exercises)
 - **2026-12-07** — Upper (Heavy) (0 min, 6 exercises)
+- **2026-12-08** — Warm up (0 min, 4 exercises)
+- **2026-12-08** — Lower (Heavy) (0 min, 4 exercises)
 
 ---
 
@@ -114,6 +116,7 @@
 | 2026-12-04 | Warm up | 3×7 @ BW | 2×3 @ BW | ⚠️ Sets short: 2/3 | S1: BW×3 | S2: BW×3 |
 | 2026-12-07 | Upper (Heavy) | 3×7 @ BW | 3×7 @ BW | ✅ Target hit | S1: BW×7 | S2: BW×7 | S3: BW×6 |
 | 2026-12-07 | Warm up | 3×7 @ BW | 2×3 @ BW | ⚠️ Sets short: 2/3 | S1: BW×3 | S2: BW×3 |
+| 2026-12-08 | Warm up | 3×7 @ BW | 1×3 @ BW | ⚠️ Sets short: 1/3 | S1: BW×3 |
 
 #### Chin Up
 | Session | Target | Actual | Status |
@@ -185,6 +188,7 @@
 | Date | Session | Target | Actual | Status | All Sets |
 |---|---|---|---|---|---|
 | 2026-12-03 | Lower (Heavy) | 4×10 @ 170.0kg | 3×10 @ 240.0kg | 🚀 Ahead — 240.0kg vs 170.0kg target | S1: 200.0kg×10 | S2: 240.0kg×10 | S3: 240.0kg×8 |
+| 2026-12-08 | Lower (Heavy) | 4×10 @ 170.0kg | 3×10 @ 240.0kg | 🚀 Ahead — 240.0kg vs 170.0kg target | S1: 200.0kg×10 | S2: 240.0kg×10 | S3: 240.0kg×9 |
 
 #### Bulgarian Split Squat
 > ⚠️ BW only weeks 1-2. Add DBs week 3 if pain-free. STOP if lower back twinges.
@@ -220,6 +224,7 @@
 | Date | Session | Target | Actual | Status | All Sets |
 |---|---|---|---|---|---|
 | 2026-12-05 | Lower (Volume) | 4×12 @ 135.0kg | 3×12 @ 140.0kg | 🚀 Ahead — 140.0kg vs 135.0kg target | S1: 140.0kg×12 | S2: 140.0kg×10 | S3: 140.0kg×9 |
+| 2026-12-08 | Lower (Heavy) | 4×12 @ 135.0kg | 3×12 @ 150.0kg | 🚀 Ahead — 150.0kg vs 135.0kg target | S1: 150.0kg×12 | S2: 150.0kg×11 | S3: 150.0kg×9 |
 
 ### CORE
 
@@ -239,6 +244,7 @@
 | 2026-12-04 | Warm up | 2×40s @ BW | 2×0 @ BW | ✅ Target hit | S1: 20s | S2: 20s |
 | 2026-12-05 | Warm up | 2×40s @ BW | 2×0 @ BW | ✅ Target hit | S1: 20s | S2: 20s |
 | 2026-12-07 | Warm up | 2×40s @ BW | 2×0 @ BW | ✅ Target hit | S1: 20s | S2: 20s |
+| 2026-12-08 | Warm up | 2×40s @ BW | 1×0 @ BW | ⚠️ Sets short: 1/2 | S1: 20s |
 
 #### Scapular Pull Ups
 > ⚠️ Primer — shoulder activation
@@ -250,13 +256,16 @@
 | 2026-12-04 | Warm up | 2×5 @ BW | 2×3 @ BW | ⚠️ Reps short: 3 vs 5 target on best set | S1: BW×3 | S2: BW×3 |
 | 2026-12-05 | Warm up | 2×5 @ BW | 2×3 @ BW | ⚠️ Reps short: 3 vs 5 target on best set | S1: BW×3 | S2: BW×3 |
 | 2026-12-07 | Warm up | 2×5 @ BW | 2×3 @ BW | ⚠️ Reps short: 3 vs 5 target on best set | S1: BW×3 | S2: BW×3 |
+| 2026-12-08 | Warm up | 2×5 @ BW | 1×3 @ BW | ⚠️ Sets short: 1/2 | S1: BW×3 |
 
 
 ### Extra Exercises (not in programme)
 
+- **Romanian Deadlift (Barbell)**: 3 working sets, best 60.0kg × 10 reps
+- **Hanging Knee Raise**: 3 working sets, best BW × 10 reps
+- **Squat (Bodyweight)**: 1 working sets, best BW × 10 reps
 - **Incline Chest Press (Machine)**: 3 working sets, best 35.0kg × 10 reps
 - **Seated Cable Row - V Grip (Cable)**: 3 working sets, best 80.0kg × 10 reps
-- **Squat (Bodyweight)**: 2 working sets, best BW × 10 reps
 - **Push Up**: 2 working sets, best BW × 10 reps
 - **Bulgarian Split Squat (Dumbbell)**: 3 working sets, best 30.0kg × 11 reps
 - **Hip Abduction (Machine)**: 4 working sets, best 110.0kg × 11 reps
@@ -267,8 +276,6 @@
 - **Chest Fly One Arm (Machine)**: 3 working sets, best 77.0kg × 12 reps
 - **Overhead Triceps Extension (Cable)**: 3 working sets, best 35.0kg × 12 reps
 - **Preacher Curl (Machine)**: 3 working sets, best 45.0kg × 12 reps
-- **Romanian Deadlift (Barbell)**: 3 working sets, best 55.0kg × 12 reps
-- **Hanging Knee Raise**: 3 working sets, best BW × 10 reps
 
 ---
 
@@ -305,4 +312,4 @@
 
 ---
 
-*Auto-generated: 2026-12-07 22:03 UTC | Source: Hevy API*
+*Auto-generated: 2026-12-08 20:44 UTC | Source: Hevy API*
