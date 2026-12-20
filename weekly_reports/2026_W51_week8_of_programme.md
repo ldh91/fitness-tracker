@@ -288,4 +288,4 @@
 
 ---
 
-*Auto-generated: 2026-12-20 14:54 UTC | Source: Hevy API*
+*Auto-generated: 2026-12-20 22:58 UTC | Source: Hevy API*
