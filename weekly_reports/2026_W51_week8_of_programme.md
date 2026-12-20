@@ -1,5 +1,5 @@
 # Weekly Training Report — Week 8 of 8
-**Generated: 17 December 2026** | Period: 2026-12-10 → 2026-12-17
+**Generated: 20 December 2026** | Period: 2026-12-13 → 2026-12-20
 *Hevy data: automatic ✅ | Nutrition + sleep: fill in at check-in*
 
 ---
@@ -13,17 +13,18 @@
 | Leg Press ⭐ | 4×10 @ 170.0kg | 3×10 @ 240.0kg | 🚀 |
 | Seated Leg Curl ⭐ | 3×12 @ 110.0kg | 3×12 @ 57.0kg | ❌ |
 
-**Sessions completed:** 5/5 | **Total working sets:** 45 | ❌ Below target
+**Sessions completed:** 6/5 | **Total working sets:** 68 | ❌ Below target
 
 ---
 
 ## 📋 Sessions This Week
 
-- **2026-12-11** — Lower (Volume) (0 min, 3 exercises)
 - **2026-12-15** — Warm up (0 min, 5 exercises)
 - **2026-12-15** — Full Body A (0 min, 5 exercises)
 - **2026-12-17** — Warm up (0 min, 5 exercises)
 - **2026-12-17** — Morning workout ☀️ (0 min, 5 exercises)
+- **2026-12-20** — Warm up (0 min, 5 exercises)
+- **2026-12-20** — Afternoon workout 💪 (0 min, 7 exercises)
 
 ---
 
@@ -102,6 +103,7 @@
 | 2026-12-15 | Warm up | 3×7 @ BW | 1×4 @ BW | ⚠️ Sets short: 1/3 | S1: BW×4 |
 | 2026-12-17 | Morning workout ☀️ | 3×7 @ BW | 3×10 @ BW | ✅ Target hit | S1: BW×10 | S2: BW×9 | S3: BW×10 |
 | 2026-12-17 | Warm up | 3×7 @ BW | 1×3 @ BW | ⚠️ Sets short: 1/3 | S1: BW×3 |
+| 2026-12-20 | Warm up | 3×7 @ BW | 2×3 @ BW | ⚠️ Sets short: 2/3 | S1: BW×3 | S2: BW×3 |
 
 #### Chin Up
 | Session | Target | Actual | Status |
@@ -199,16 +201,15 @@
 #### Seated Leg Curl (Machine) ⭐
 | Date | Session | Target | Actual | Status | All Sets |
 |---|---|---|---|---|---|
-| 2026-12-11 | Lower (Volume) | 3×12 @ 110.0kg | 2×12 @ 57.0kg | ❌ Weight 53.0kg short (57.0kg vs 110.0kg) | S1: 57.0kg×12 | S2: 57.0kg×12 |
 | 2026-12-15 | Full Body A | 3×12 @ 110.0kg | 3×12 @ 57.0kg | ❌ Weight 53.0kg short (57.0kg vs 110.0kg) | S1: 57.0kg×12 | S2: 57.0kg×12 | S3: 57.0kg×12 |
 
 ### LEGS — Calves
 
 
 #### Standing Calf Raise (Machine)
-| Session | Target | Actual | Status |
-|---|---|---|---|
-| — | 4×12 @ 135.0kg | Not logged | ❌ Missing |
+| Date | Session | Target | Actual | Status | All Sets |
+|---|---|---|---|---|---|
+| 2026-12-20 | Afternoon workout 💪 | 4×12 @ 135.0kg | 3×10 @ 140.0kg | 🚀 Ahead — 140.0kg vs 135.0kg target | S1: 140.0kg×10 | S2: 140.0kg×10 | S3: 140.0kg×9 |
 
 ### CORE
 
@@ -225,6 +226,7 @@
 |---|---|---|---|---|---|
 | 2026-12-15 | Warm up | 2×40s @ BW | 1×0 @ BW | ⚠️ Sets short: 1/2 | S1: 20s |
 | 2026-12-17 | Warm up | 2×40s @ BW | 1×0 @ BW | ⚠️ Sets short: 1/2 | S1: 20s |
+| 2026-12-20 | Warm up | 2×40s @ BW | 2×0 @ BW | ✅ Target hit | S1: 20s | S2: 20s |
 
 #### Scapular Pull Ups
 > ⚠️ Primer — shoulder activation
@@ -233,18 +235,23 @@
 |---|---|---|---|---|---|
 | 2026-12-15 | Warm up | 2×5 @ BW | 1×3 @ BW | ⚠️ Sets short: 1/2 | S1: BW×3 |
 | 2026-12-17 | Warm up | 2×5 @ BW | 1×3 @ BW | ⚠️ Sets short: 1/2 | S1: BW×3 |
+| 2026-12-20 | Warm up | 2×5 @ BW | 2×3 @ BW | ⚠️ Reps short: 3 vs 5 target on best set | S1: BW×3 | S2: BW×3 |
 
 
 ### Extra Exercises (not in programme)
 
+- **Hip Adduction (Machine)**: 3 working sets, best 135.0kg × 13 reps
+- **Hip Abduction (Machine)**: 3 working sets, best 110.0kg × 12 reps
+- **Back Extension (Weighted Hyperextension)**: 2 working sets, best 10.0kg × 10 reps
+- **Hanging Knee Raise**: 3 working sets, best BW × 10 reps
+- **Crunch (Machine)**: 3 working sets, best 40.0kg × 10 reps
+- **Preacher Curl (Machine)**: 3 working sets, best 35.0kg × 12 reps
+- **Squat (Bodyweight)**: 2 working sets, best BW × 10 reps
+- **Push Up**: 2 working sets, best BW × 10 reps
 - **Chest Press (Machine)**: 3 working sets, best 65.0kg × 10 reps
 - **Romanian Deadlift (Barbell)**: 3 working sets, best 60.0kg × 10 reps
-- **Squat (Bodyweight)**: 1 working sets, best BW × 10 reps
-- **Push Up**: 1 working sets, best BW × 10 reps
 - **Incline Chest Press (Machine)**: 2 working sets, best 35.0kg × 10 reps
 - **Seated Cable Row - V Grip (Cable)**: 2 working sets, best 80.0kg × 10 reps
-- **Bulgarian Split Squat (Dumbbell)**: 3 working sets, best 30.0kg × 11 reps
-- **Hip Thrust (Machine)**: 2 working sets, best 130.0kg × 11 reps
 
 ---
 
@@ -281,4 +288,4 @@
 
 ---
 
-*Auto-generated: 2026-12-17 15:17 UTC | Source: Hevy API*
+*Auto-generated: 2026-12-20 14:54 UTC | Source: Hevy API*
