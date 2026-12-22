@@ -1,5 +1,5 @@
 # Weekly Training Report — Week 8 of 8
-**Generated: 21 December 2026** | Period: 2026-12-14 → 2026-12-21
+**Generated: 22 December 2026** | Period: 2026-12-15 → 2026-12-22
 *Hevy data: automatic ✅ | Nutrition + sleep: fill in at check-in*
 
 ---
@@ -9,24 +9,23 @@
 | Lift | W8 Target | Actual | Status |
 |---|---|---|---|
 | Bench Press (Heavy) ⭐ | 4×5 @ 72.5kg | ❌ Not logged | ❌ |
-| Weighted Pull Up (Heavy) ⭐ | 3×5 @ 10.0kg | 3×8 @ 12.5kg | 🚀 |
-| Leg Press ⭐ | 4×10 @ 170.0kg | 3×10 @ 240.0kg | 🚀 |
-| Seated Leg Curl ⭐ | 3×12 @ 110.0kg | 3×12 @ 57.0kg | ❌ |
+| Weighted Pull Up (Heavy) ⭐ | 3×5 @ 10.0kg | ❌ Not logged | ❌ |
+| Leg Press ⭐ | 4×10 @ 170.0kg | 3×8 @ 250.0kg | 🚀 |
+| Seated Leg Curl ⭐ | 3×12 @ 110.0kg | ❌ Not logged | ❌ |
 
-**Sessions completed:** 8/5 | **Total working sets:** 91 | ❌ Below target
+**Sessions completed:** 7/5 | **Total working sets:** 85 | ❌ Below target
 
 ---
 
 ## 📋 Sessions This Week
 
-- **2026-12-15** — Warm up (0 min, 5 exercises)
-- **2026-12-15** — Full Body A (0 min, 5 exercises)
 - **2026-12-17** — Warm up (0 min, 5 exercises)
 - **2026-12-17** — Morning workout ☀️ (0 min, 5 exercises)
 - **2026-12-20** — Warm up (0 min, 5 exercises)
 - **2026-12-20** — Afternoon workout 💪 (0 min, 7 exercises)
 - **2026-12-21** — Warm up (0 min, 5 exercises)
 - **2026-12-21** — Upper (Heavy) (0 min, 6 exercises)
+- **2026-12-22** — Lower (Heavy) (0 min, 4 exercises)
 
 ---
 
@@ -95,16 +94,15 @@
 
 
 #### Pull Up (Weighted) ⭐
-| Date | Session | Target | Actual | Status | All Sets |
-|---|---|---|---|---|---|
-| 2026-12-15 | Full Body A | 3×5 @ 10.0kg | 3×8 @ 12.5kg | 🚀 Ahead — 12.5kg vs 10.0kg target | S1: 12.5kg×8 | S2: 12.5kg×6 | S3: 12.5kg×6 |
+| Session | Target | Actual | Status |
+|---|---|---|---|
+| — | 3×5 @ 10.0kg | Not logged | ❌ Missing |
 
 #### Pull Up
 > ⚠️ Drop sets after weighted — sub-maximal, never to failure
 
 | Date | Session | Target | Actual | Status | All Sets |
 |---|---|---|---|---|---|
-| 2026-12-15 | Warm up | 3×7 @ BW | 1×4 @ BW | ⚠️ Sets short: 1/3 | S1: BW×4 |
 | 2026-12-17 | Morning workout ☀️ | 3×7 @ BW | 3×10 @ BW | ✅ Target hit | S1: BW×10 | S2: BW×9 | S3: BW×10 |
 | 2026-12-17 | Warm up | 3×7 @ BW | 1×3 @ BW | ⚠️ Sets short: 1/3 | S1: BW×3 |
 | 2026-12-20 | Warm up | 3×7 @ BW | 2×3 @ BW | ⚠️ Sets short: 2/3 | S1: BW×3 | S2: BW×3 |
@@ -180,7 +178,7 @@
 #### Leg Press (Machine) ⭐
 | Date | Session | Target | Actual | Status | All Sets |
 |---|---|---|---|---|---|
-| 2026-12-15 | Full Body A | 4×10 @ 170.0kg | 3×10 @ 240.0kg | 🚀 Ahead — 240.0kg vs 170.0kg target | S1: 220.0kg×8 | S2: 240.0kg×10 | S3: 240.0kg×10 |
+| 2026-12-22 | Lower (Heavy) | 4×10 @ 170.0kg | 3×8 @ 250.0kg | 🚀 Ahead — 250.0kg vs 170.0kg target | S1: 220.0kg×8 | S2: 250.0kg×8 | S3: 250.0kg×6 |
 
 #### Bulgarian Split Squat
 > ⚠️ BW only weeks 1-2. Add DBs week 3 if pain-free. STOP if lower back twinges.
@@ -205,9 +203,9 @@
 | — | 3×15 @ 32.5kg | Not logged | ❌ Missing |
 
 #### Seated Leg Curl (Machine) ⭐
-| Date | Session | Target | Actual | Status | All Sets |
-|---|---|---|---|---|---|
-| 2026-12-15 | Full Body A | 3×12 @ 110.0kg | 3×12 @ 57.0kg | ❌ Weight 53.0kg short (57.0kg vs 110.0kg) | S1: 57.0kg×12 | S2: 57.0kg×12 | S3: 57.0kg×12 |
+| Session | Target | Actual | Status |
+|---|---|---|---|
+| — | 3×12 @ 110.0kg | Not logged | ❌ Missing |
 
 ### LEGS — Calves
 
@@ -216,6 +214,7 @@
 | Date | Session | Target | Actual | Status | All Sets |
 |---|---|---|---|---|---|
 | 2026-12-20 | Afternoon workout 💪 | 4×12 @ 135.0kg | 3×10 @ 140.0kg | 🚀 Ahead — 140.0kg vs 135.0kg target | S1: 140.0kg×10 | S2: 140.0kg×10 | S3: 140.0kg×9 |
+| 2026-12-22 | Lower (Heavy) | 4×12 @ 135.0kg | 3×12 @ 150.0kg | 🚀 Ahead — 150.0kg vs 135.0kg target | S1: 150.0kg×12 | S2: 150.0kg×11 | S3: 150.0kg×10 |
 
 ### CORE
 
@@ -230,7 +229,6 @@
 
 | Date | Session | Target | Actual | Status | All Sets |
 |---|---|---|---|---|---|
-| 2026-12-15 | Warm up | 2×40s @ BW | 1×0 @ BW | ⚠️ Sets short: 1/2 | S1: 20s |
 | 2026-12-17 | Warm up | 2×40s @ BW | 1×0 @ BW | ⚠️ Sets short: 1/2 | S1: 20s |
 | 2026-12-20 | Warm up | 2×40s @ BW | 2×0 @ BW | ✅ Target hit | S1: 20s | S2: 20s |
 | 2026-12-21 | Warm up | 2×40s @ BW | 1×0 @ BW | ⚠️ Sets short: 1/2 | S1: 20s |
@@ -240,7 +238,6 @@
 
 | Date | Session | Target | Actual | Status | All Sets |
 |---|---|---|---|---|---|
-| 2026-12-15 | Warm up | 2×5 @ BW | 1×3 @ BW | ⚠️ Sets short: 1/2 | S1: BW×3 |
 | 2026-12-17 | Warm up | 2×5 @ BW | 1×3 @ BW | ⚠️ Sets short: 1/2 | S1: BW×3 |
 | 2026-12-20 | Warm up | 2×5 @ BW | 2×3 @ BW | ⚠️ Reps short: 3 vs 5 target on best set | S1: BW×3 | S2: BW×3 |
 | 2026-12-21 | Warm up | 2×5 @ BW | 1×3 @ BW | ⚠️ Sets short: 1/2 | S1: BW×3 |
@@ -248,6 +245,8 @@
 
 ### Extra Exercises (not in programme)
 
+- **Romanian Deadlift (Barbell)**: 3 working sets, best 60.0kg × 10 reps
+- **Hanging Knee Raise**: 3 working sets, best BW × 10 reps
 - **Incline Chest Press (Machine)**: 3 working sets, best 35.0kg × 10 reps
 - **Seated Cable Row - V Grip (Cable)**: 3 working sets, best 80.0kg × 10 reps
 - **Preacher Curl (Machine)**: 3 working sets, best 43.0kg × 12 reps
@@ -256,10 +255,8 @@
 - **Hip Adduction (Machine)**: 3 working sets, best 135.0kg × 13 reps
 - **Hip Abduction (Machine)**: 3 working sets, best 110.0kg × 12 reps
 - **Back Extension (Weighted Hyperextension)**: 2 working sets, best 10.0kg × 10 reps
-- **Hanging Knee Raise**: 3 working sets, best BW × 10 reps
 - **Crunch (Machine)**: 3 working sets, best 40.0kg × 10 reps
 - **Chest Press (Machine)**: 3 working sets, best 65.0kg × 10 reps
-- **Romanian Deadlift (Barbell)**: 3 working sets, best 60.0kg × 10 reps
 
 ---
 
@@ -296,4 +293,4 @@
 
 ---
 
-*Auto-generated: 2026-12-21 18:07 UTC | Source: Hevy API*
+*Auto-generated: 2026-12-22 16:04 UTC | Source: Hevy API*
