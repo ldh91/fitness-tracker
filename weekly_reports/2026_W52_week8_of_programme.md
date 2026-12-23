@@ -1,5 +1,5 @@
 # Weekly Training Report — Week 8 of 8
-**Generated: 22 December 2026** | Period: 2026-12-15 → 2026-12-22
+**Generated: 23 December 2026** | Period: 2026-12-16 → 2026-12-23
 *Hevy data: automatic ✅ | Nutrition + sleep: fill in at check-in*
 
 ---
@@ -13,7 +13,7 @@
 | Leg Press ⭐ | 4×10 @ 170.0kg | 3×8 @ 250.0kg | 🚀 |
 | Seated Leg Curl ⭐ | 3×12 @ 110.0kg | ❌ Not logged | ❌ |
 
-**Sessions completed:** 7/5 | **Total working sets:** 85 | ❌ Below target
+**Sessions completed:** 9/5 | **Total working sets:** 125 | ✅ On target
 
 ---
 
@@ -26,6 +26,8 @@
 - **2026-12-21** — Warm up (0 min, 5 exercises)
 - **2026-12-21** — Upper (Heavy) (0 min, 6 exercises)
 - **2026-12-22** — Lower (Heavy) (0 min, 4 exercises)
+- **2026-12-23** — Warm up (0 min, 5 exercises)
+- **2026-12-23** — Upper (Volume) (0 min, 10 exercises)
 
 ---
 
@@ -48,9 +50,9 @@
 | — | 3×10 @ 57.5kg | Not logged | ❌ Missing |
 
 #### Chest Fly (Machine)
-| Session | Target | Actual | Status |
-|---|---|---|---|
-| — | 3×12 @ 85.0kg | Not logged | ❌ Missing |
+| Date | Session | Target | Actual | Status | All Sets |
+|---|---|---|---|---|---|
+| 2026-12-23 | Upper (Volume) | 3×15 @ 80.0kg | 3×12 @ 77.0kg | ❌ Weight 3.0kg short (77.0kg vs 80.0kg) | S1: 77.0kg×12 | S2: 77.0kg×12 | S3: 77.0kg×11 |
 
 ### PUSH — Shoulders
 
@@ -67,9 +69,9 @@
 | — | 3×12 @ 50.0kg | Not logged | ❌ Missing |
 
 #### Single Arm Lateral Raise (Cable)
-| Session | Target | Actual | Status |
-|---|---|---|---|
-| — | 3×12 each side @ 10.0kg | Not logged | ❌ Missing |
+| Date | Session | Target | Actual | Status | All Sets |
+|---|---|---|---|---|---|
+| 2026-12-23 | Upper (Volume) | 3×12 each side @ 10.0kg | 3×13 @ 12.0kg | 🚀 Ahead — 12.0kg vs 10.0kg target | S1: 12.0kg×13 | S2: 12.0kg×13 | S3: 12.0kg×12 |
 
 ### PUSH — Triceps
 
@@ -81,9 +83,9 @@
 | 2026-12-21 | Upper (Heavy) | 3×12 @ 10.0kg | 3×15 @ BW | ❌ Weight 10.0kg short (0.0kg vs 10.0kg) | S1: BW×15 | S2: BW×15 | S3: BW×15 |
 
 #### Triceps Pushdown
-| Session | Target | Actual | Status |
-|---|---|---|---|
-| — | 3×12 @ 67.5kg | Not logged | ❌ Missing |
+| Date | Session | Target | Actual | Status | All Sets |
+|---|---|---|---|---|---|
+| 2026-12-23 | Upper (Volume) | 3×12 @ 67.5kg | 3×12 @ 55.0kg | ❌ Weight 12.5kg short (55.0kg vs 67.5kg) | S1: 55.0kg×12 | S2: 55.0kg×12 | S3: 55.0kg×12 |
 
 #### Single Arm Triceps Pushdown (Cable)
 | Session | Target | Actual | Status |
@@ -108,6 +110,8 @@
 | 2026-12-20 | Warm up | 3×7 @ BW | 2×3 @ BW | ⚠️ Sets short: 2/3 | S1: BW×3 | S2: BW×3 |
 | 2026-12-21 | Upper (Heavy) | 3×7 @ BW | 3×15 @ BW | ✅ Target hit | S1: BW×15 | S2: BW×8 | S3: BW×8 |
 | 2026-12-21 | Warm up | 3×7 @ BW | 1×3 @ BW | ⚠️ Sets short: 1/3 | S1: BW×3 |
+| 2026-12-23 | Upper (Volume) | 3×7 @ BW | 3×8 @ BW | ✅ Target hit | S1: BW×8 | S2: BW×8 | S3: BW×8 |
+| 2026-12-23 | Warm up | 3×7 @ BW | 2×3 @ BW | ⚠️ Sets short: 2/3 | S1: BW×3 | S2: BW×3 |
 
 #### Chin Up
 | Session | Target | Actual | Status |
@@ -232,6 +236,7 @@
 | 2026-12-17 | Warm up | 2×40s @ BW | 1×0 @ BW | ⚠️ Sets short: 1/2 | S1: 20s |
 | 2026-12-20 | Warm up | 2×40s @ BW | 2×0 @ BW | ✅ Target hit | S1: 20s | S2: 20s |
 | 2026-12-21 | Warm up | 2×40s @ BW | 1×0 @ BW | ⚠️ Sets short: 1/2 | S1: 20s |
+| 2026-12-23 | Warm up | 2×40s @ BW | 2×0 @ BW | ✅ Target hit | S1: 20s | S2: 20s |
 
 #### Scapular Pull Ups
 > ⚠️ Primer — shoulder activation
@@ -241,17 +246,23 @@
 | 2026-12-17 | Warm up | 2×5 @ BW | 1×3 @ BW | ⚠️ Sets short: 1/2 | S1: BW×3 |
 | 2026-12-20 | Warm up | 2×5 @ BW | 2×3 @ BW | ⚠️ Reps short: 3 vs 5 target on best set | S1: BW×3 | S2: BW×3 |
 | 2026-12-21 | Warm up | 2×5 @ BW | 1×3 @ BW | ⚠️ Sets short: 1/2 | S1: BW×3 |
+| 2026-12-23 | Warm up | 2×5 @ BW | 2×3 @ BW | ⚠️ Reps short: 3 vs 5 target on best set | S1: BW×3 | S2: BW×3 |
 
 
 ### Extra Exercises (not in programme)
 
+- **Bench Press (Dumbbell)**: 3 working sets, best 30.0kg × 11 reps
+- **Rear Delt Reverse Fly (Machine Rollers)**: 3 working sets, best 50.0kg × 10 reps
+- **Face Pull**: 3 working sets, best 55.0kg × 13 reps
+- **Overhead Triceps Extension (Cable)**: 3 working sets, best 35.0kg × 12 reps
+- **Bicep Curl (Machine)**: 3 working sets, best 35.0kg × 12 reps
+- **Preacher Curl (Machine)**: 3 working sets, best 45.0kg × 12 reps
+- **Squat (Bodyweight)**: 2 working sets, best BW × 10 reps
+- **Push Up**: 2 working sets, best BW × 10 reps
 - **Romanian Deadlift (Barbell)**: 3 working sets, best 60.0kg × 10 reps
 - **Hanging Knee Raise**: 3 working sets, best BW × 10 reps
 - **Incline Chest Press (Machine)**: 3 working sets, best 35.0kg × 10 reps
 - **Seated Cable Row - V Grip (Cable)**: 3 working sets, best 80.0kg × 10 reps
-- **Preacher Curl (Machine)**: 3 working sets, best 43.0kg × 12 reps
-- **Squat (Bodyweight)**: 1 working sets, best BW × 10 reps
-- **Push Up**: 1 working sets, best BW × 10 reps
 - **Hip Adduction (Machine)**: 3 working sets, best 135.0kg × 13 reps
 - **Hip Abduction (Machine)**: 3 working sets, best 110.0kg × 12 reps
 - **Back Extension (Weighted Hyperextension)**: 2 working sets, best 10.0kg × 10 reps
@@ -293,4 +304,4 @@
 
 ---
 
-*Auto-generated: 2026-12-22 16:04 UTC | Source: Hevy API*
+*Auto-generated: 2026-12-23 15:56 UTC | Source: Hevy API*
